@@ -3,6 +3,8 @@
 ## 📊 Project Overview
 This project analyzes the global reserves, production lifecycles, and price trends of **Chromium**, a critical industrial mineral. Using data from the **USGS (United States Geological Survey)**, the analysis highlights the strategic risks and economic opportunities in the chromium market.
 
+![Dashboard](outputs/chromium_reserve_analysis.png)
+
 ## 🎯 Key Findings
 * **Reserves:** Kazakhstan and South Africa dominate the global supply, holding the majority of known reserves.
 * **Production Life:** Current extraction rates suggest a critical shortage risk for several major producers within the next decade.
