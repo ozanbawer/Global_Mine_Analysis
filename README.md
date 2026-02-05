@@ -1,29 +1,23 @@
-# Global Mineral Analysis: Chromium 🌍
+# Global Mineral Analysis Series 🌍⛏️
 
-## 📊 Project Overview
-This project analyzes the global reserves, production lifecycles, and price trends of **Chromium**, a critical industrial mineral. Using data from the **USGS (United States Geological Survey)**, the analysis highlights the strategic risks and economic opportunities in the chromium market.
+Welcome to my **Global Mineral Analysis** repository. In this ongoing series, I leverage Data Analysis and Python to explore the economic, geological, and strategic aspects of critical minerals driving the global economy.
 
-![Dashboard](outputs/chromium_reserve_analysis.png)
+As a **Geological Engineer (MSc)** and **Data Analyst**, my goal is to bridge the gap between geological insights and market data.
 
-## 🎯 Key Findings
-* **Reserves:** Kazakhstan and South Africa dominate the global supply, holding the majority of known reserves.
-* **Production Life:** Current extraction rates suggest a critical shortage risk for several major producers within the next decade.
-* **Market Trend:** Chromium prices have shown a significant upward trend over the last 5 years, doubling in value due to supply chain constraints and increasing demand.
+## 📚 Project Series
 
-## 🛠️ Technologies Used
-* **Python:** Core programming language.
-* **Pandas:** Data manipulation and cleaning.
-* **Matplotlib:** Data visualization and dashboard creation.
+| Vol. | Mineral | Focus Area | Status |
+| :--- | :--- | :--- | :--- |
+| **01** | [**Chromium (Krom)**](./Vol_1_Chromium) | Global Reserves vs. Production Lifecycle | ✅ Completed |
+| **02** | [**Copper (Bakır)**](./Vol_2_Copper) | Supply/Demand & Green Energy Transition | ✅ Completed |
+| **03** | *Coming Soon* | *Planned: Lithium or Rare Earth Elements* | ⏳ Pending |
 
-## 📂 Repository Structure
-* `data/`: Contains raw Excel datasets (USGS sources).
-* `notebooks/`: Jupyter Notebooks with step-by-step analysis code.
-* `outputs/`: Generated high-quality charts and dashboards.
-
-## 🚀 How to Run
-1.  Clone the repository.
-2.  Install dependencies: `pip install -r requirements.txt`
-3.  Run the notebook in the `notebooks` folder.
+## 🛠️ Tech Stack
+* **Language:** Python 🐍
+* **Libraries:** Pandas, Matplotlib, NumPy, Seaborn
+* **Tools:** Jupyter Notebook, VS Code
 
 ---
-*Author: Ozan Baran - Geological Engineer & Data Analyst*
+### 👨‍💻 About Me
+I am **Ozan**, a Geological Engineer specializing in data-driven market analysis.
+* [LinkedIn Profile](https://www.linkedin.com/in/ozanbawer/)
